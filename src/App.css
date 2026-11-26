@@ -1,0 +1,180 @@
+.app {
+  width: 100%;
+  max-width: 500px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0 14px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.reset-button {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #eee;
+  cursor: pointer;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  padding-top: 12px;
+}
+
+.message {
+  height: 20px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.game-board {
+  display: grid;
+  gap: 6px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(5, 54px);
+  gap: 6px;
+}
+
+.tile {
+  width: 54px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ccc;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.tile--filled {
+  border-color: #777;
+}
+
+.tile--correct,
+.key--correct {
+  background: #6aaa64;
+  border-color: #6aaa64;
+  color: white;
+}
+
+.tile--present,
+.key--present {
+  background: #c9b458;
+  border-color: #c9b458;
+  color: white;
+}
+
+.tile--absent,
+.key--absent {
+  background: #787c7e;
+  border-color: #787c7e;
+  color: white;
+}
+
+.keyboard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.key {
+  flex: 1;
+  max-width: 42px;
+  height: 48px;
+  border: 0;
+  border-radius: 4px;
+  background: #ddd;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.key-wide {
+  max-width: 65px;
+  font-size: 11px;
+}
+
+.key:disabled {
+  cursor: default;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.modal {
+  width: 100%;
+  max-width: 320px;
+  padding: 24px;
+  background: white;
+  text-align: center;
+}
+
+.modal h2 {
+  margin-top: 0;
+}
+
+.modal p {
+  line-height: 1.5;
+}
+
+.solution {
+  margin: 18px 0;
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.play-button {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 4px;
+  background: #6aaa64;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 380px) {
+  .row {
+    grid-template-columns: repeat(5, 48px);
+  }
+
+  .tile {
+    width: 48px;
+    height: 48px;
+  }
+
+  .key {
+    height: 42px;
+    font-size: 12px;
+  }
+}
